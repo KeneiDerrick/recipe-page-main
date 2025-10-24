@@ -1,0 +1,146 @@
+body {
+    margin: 30px auto;
+    padding: 5px;
+    background-color: hsl(30, 54%, 90%);
+}
+.recipe {
+    width: 40%;
+    margin: 30px auto;
+    padding: 35px;
+    border-radius: 15px;
+    background-color: white;
+}
+.image {
+    width: 100%;
+    margin: 30px auto;
+    border-radius: 15px;
+    overflow: hidden;
+}
+.image img {
+    width: 100%;
+    margin: 30px auto;
+    border-radius: 15px;
+}
+.omelette {
+    margin: 30px auto;
+}
+.preparation {
+    margin: 30px auto;
+}
+.ingredients {
+    margin: 30px auto;
+}
+.instructions {
+    margin: 30px auto;
+}
+.recipe h1 {
+    font-size: 2.5rem;
+}
+.preparation {
+    background-color: hsl(334, 35%, 91%);
+    padding: 20px;
+    line-height: 2rem;
+    border-radius: 15px;
+}
+.preparation h2 {
+    font-size: 20px;
+    height: 400;
+    color: maroon;
+}
+.ingredients {
+     padding: 20px;
+    line-height: 2rem;
+}
+.ingredients h1 {
+    color: maroon;
+}
+.instructions {
+    margin: 30px auto;
+    line-height: 2rem;
+    border-bottom: 0.5px solid rgb(196, 193, 193);
+    gap: 20px;
+}
+.instructions ul {
+    color: maroon;
+}
+.instructions h1 {
+    font-size: 32px;
+    font-weight: 800;
+    color: hsl(14, 45%, 36%);
+}
+
+@media (max-width:600px) {
+    body {
+    margin: 30px auto;
+    padding: 5px;
+    background-color: hsl(30, 54%, 90%);
+}
+.recipe {
+    width: 40%;
+    margin: 30px auto;
+    padding: 35px;
+    border-radius: 15px;
+    background-color: white;
+}
+.image {
+    width: 100%;
+    margin: 30px auto;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.image img {
+    width: 100%;
+    margin: 30px auto;
+    border-radius: 15px;
+}
+.omelette {
+    margin: 30px auto;
+}
+.preparation {
+    margin: 30px auto;
+}
+.ingredients {
+    margin: 30px auto;
+}
+.instructions {
+    margin: 30px auto;
+}
+.recipe h1 {
+    font-size: 2.5rem;
+}
+.preparation {
+    background-color: hsl(334, 35%, 91%);
+    padding: 20px;
+    line-height: 2rem;
+    margin: 20px auto;
+    border-radius: 15px;
+}
+.preparation h2 {
+    font-size: 20px;
+    height: 400;
+    color: maroon;
+}
+.ingredients {
+   padding: 20px;
+    line-height: 2rem;
+    margin: 20px auto;
+}
+.ingredients h1 {
+    color: maroon;
+}
+.instructions {
+    margin: 30px auto;
+    line-height: 2rem;
+    border-bottom: 0.5px solid rgb(196, 193, 193);
+    gap: 20px;
+}
+.instructions ul {
+    color: maroon;
+}
+.instructions h1 {
+    font-size: 32px;
+    font-weight: 800;
+    color: hsl(14, 45%, 36%);
+}
+}
